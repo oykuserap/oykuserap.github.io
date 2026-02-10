@@ -209,27 +209,3 @@ Add to the `<head>` section of `index.html`:
   gtag('config', 'GA_TRACKING_ID');
 </script>
 ```
-
-### Contact Form Backend
-
-The current form shows a success message but doesn't send emails. To add functionality:
-
-1. **Use Formspree**: Add `action="https://formspree.io/f/your-form-id"` to the form
-2. **Use Netlify Forms**: Add `netlify` attribute to the form
-3. **Use EmailJS**: Implement with JavaScript
-
-### Dark Mode
-
-Add a dark mode toggle by implementing CSS custom properties and JavaScript toggle functionality.
-
-## License
-
-Feel free to use this template for your personal portfolio. No attribution required.
-
-## Support
-
-If you encounter any issues or have questions, feel free to open an issue in the repository or contact me through the portfolio contact form.
-
----
-
-**Happy coding! 🚀**
