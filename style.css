@@ -75,11 +75,11 @@ p { margin: 0 0 16px; }
 .intro { display: flex; gap: 28px; align-items: flex-start; }
 .photo {
   width: 180px; height: 180px; object-fit: cover;
-  border-radius: 16px; flex-shrink: 0; display: block; margin-top: 6px;
+  flex-shrink: 0; display: block; margin-top: 6px; order: 2;
 }
 @media (max-width: 560px) {
   .intro { flex-direction: column; gap: 20px; }
-  .photo { width: 160px; height: 160px; }
+  .photo { width: 160px; height: 160px; order: 0; }
 }
 
 /* experience / post lists */
