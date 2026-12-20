@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Engineer, Toyota Financial Services | Serap Ogut</title>
+  <meta name="description" content="Serap Ogut — AI engineer in Dallas. Experience and writing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="/">Serap Ogut</a>
+        <div class="links">
+          <a href="/experience/">experience</a>
+          <a href="/projects/">projects</a>
+          <a href="/blog/">blog</a>
+          <a href="/resume.pdf" target="_blank" rel="noopener">resume</a>
+          <span>/</span>
+          <button id="theme-toggle" aria-label="Toggle theme">
+            <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap narrow">
+      <article class="animate">
+        <a class="back-btn" href="/experience/"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg> Back to experience</a>
+        <span class="meta">Jan 2026 – Present · Dallas, TX</span>
+        <h1>AI Engineer</h1>
+        <p class="org">Toyota Financial Services</p>
+
+        <h2>Overview</h2>
+        <p>I'm on the central AI team at Toyota Financial Services, a team of about 12 that owns the company's Amazon Bedrock platform. Anyone at TFS who wants to use AI goes through us, so my work is split between two sides: building the <strong>platform</strong> other teams rely on, and building <strong>LLM applications</strong> for the business on top of it.</p>
+        <p>I joined full-time after leading <a href="/projects/">Quorra</a>, a TFS-sponsored pilot, which turned into my offer.</p>
+
+        <h2>Platform ownership</h2>
+        <ul>
+          <li><strong>Agent orchestration.</strong> I introduced Amazon Bedrock AgentCore to the platform, evaluated it against the options we already had, and led its integration for multi-agent orchestration with Strands Agents. I'm the primary owner of AgentCore on the platform.</li>
+          <li><strong>Guardrails.</strong> I own the guardrail architecture: PII redaction, prompt-injection defense and other policies that turn risk and compliance requirements into rules for using LLMs safely on financial data. The design meets TFS enterprise security and compliance standards, and teams can request custom guardrails for their use case through an approval process.</li>
+          <li><strong>Reusable access.</strong> I noticed teams were rebuilding the same agents on their own, so we shipped agent templates, APIs and Bedrock access through an SDK instead. That's a big part of why the platform grew from a pilot to <strong>100+ users (12x) in two months</strong>.</li>
+          <li><strong>In progress:</strong> a “team of agents”, a multi-agent system that gives people a single access point to all of our agents.</li>
+        </ul>
+
+        <h2>LLM applications</h2>
+        <p>I partner with business and engineering teams to scope and ship production LLM apps (5+ so far), iterating on user feedback.</p>
+        <ul>
+          <li><strong>ADR creator and analyzer.</strong> Agents that draft and review architecture decision records, cutting ADR writing and review time by <strong>60%</strong>.</li>
+          <li><strong>SEC filings analyzer.</strong> Analyzes SEC documents for internal teams and removed the back-and-forth review cycles between them.</li>
+          <li><strong>Everyday automation.</strong> Smaller agents that take repetitive tasks off people's plates.</li>
+        </ul>
+
+        <h2>ML platform</h2>
+        <p>I also work on the ML engineering and MLOps side. Our team launched an ML platform on Amazon SageMaker for TFS teams to run EDA and model training, now used by <strong>30+ users</strong>.</p>
+        <ul>
+          <li>Built core pieces: notebook templates, training pipelines, model deployments and IAM access controls.</li>
+          <li>Helped design the feature store and the shared-account setup, so teams can reuse features and get governed access to ML resources.</li>
+          <li>Validated the platform end to end, from training through deployment.</li>
+          <li>Automated deployments and resource provisioning with Terraform and CI/CD (Harness).</li>
+        </ul>
+
+        <h2>Tools</h2>
+        <div class="tag-list"><span class="tag">Python</span><span class="tag">Amazon Bedrock</span><span class="tag">AgentCore</span><span class="tag">Strands Agents</span><span class="tag">Bedrock Guardrails</span><span class="tag">AWS Lambda</span><span class="tag">API Gateway</span><span class="tag">Terraform</span><span class="tag">SageMaker</span><span class="tag">Harness</span></div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <span>© <span id="year">2026</span> Serap Ogut</span>
+        <div class="social">
+          <a href="https://github.com/oykuserap" target="_blank" rel="noopener">github</a>
+          <a href="https://www.linkedin.com/in/serapogut/" target="_blank" rel="noopener">linkedin</a>
+          <a href="mailto:ogutoykuserap@gmail.com">email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
